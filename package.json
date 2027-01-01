@@ -1,6 +1,6 @@
 {
   "name": "svelte-carbonads",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Cabonads component for Svelte.",
   "license": "MIT",
   "homepage": "https://svelte-carbonads.codewithshin.com/",
@@ -97,6 +97,10 @@
     "vite-plugin-devtools-json": "^1.1.2",
     "vitest": "^5.1.2"
   },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -107,9 +111,5 @@
       "svelte": "./dist/Carbonads.svelte"
     },
     "./package.json": "./package.json"
-  },
-  "imports": {
-    "#lib": "./src/lib/index.js",
-    "#lib/*": "./src/lib/*"
   }
 }

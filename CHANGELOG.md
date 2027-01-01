@@ -1,5 +1,11 @@
 # svelte-carbonads
 
+## 2.0.3
+
+### Patch Changes
+
+- Add SvelteKit 3 support. Requires SvelteKit 2.12 or later.
+
 ## 2.0.2
 
 ### Patch Changes
