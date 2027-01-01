@@ -107,5 +107,9 @@
       "svelte": "./dist/Carbonads.svelte"
     },
     "./package.json": "./package.json"
+  },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
   }
 }
